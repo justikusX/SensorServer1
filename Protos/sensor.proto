@@ -1,0 +1,19 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "SensorNetwork";
+
+service SensorService {
+  rpc SendSensorData (stream SensorData) returns (StatisticsResponse);
+}
+
+message SensorData {
+  int32 sensor_id = 1;
+  double value = 2;
+  int64 timestamp = 3;
+}
+
+message StatisticsResponse {
+  map<int32, double> averages = 1;
+  int32 total_points = 2;
+  double max_value = 3;
+}

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SensorClient/SensorClient.csproj" />
+  <Project Path="SensorServer.csproj" />
+</Solution>
